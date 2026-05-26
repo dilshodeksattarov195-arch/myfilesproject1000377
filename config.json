@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "helpercalculate",
+        "uuid": 2505919,
+        "checksum": "g2oeot"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
